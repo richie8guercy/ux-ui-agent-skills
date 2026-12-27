@@ -179,18 +179,16 @@
   .card strong{display:block;font-size:var(--text-lg);letter-spacing:-0.01em}
   .card span{display:block;color:var(--lin-ink-3);font-size:var(--text-sm);margin-block-start:var(--space-2)}
 
-  /* The five websites: two lead on the first row, three follow on the second, so
+  /* The six websites: two lead on the first row, four follow on the second, so
      nothing is a hole and the eye has a first place to land. Cards in a row share
      a width, so they share a height. */
   .sites-cards{grid-template-columns:minmax(0,1fr)}
   @media (min-width:40rem){
     .sites-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
-    .sites-cards > :last-child{grid-column:1 / -1}
   }
   @media (min-width:64rem){
-    .sites-cards{grid-template-columns:repeat(6,minmax(0,1fr))}
-    .sites-cards > *, .sites-cards > :last-child{grid-column:span 2}
-    .sites-cards > :nth-child(-n+2){grid-column:span 3}
+    .sites-cards{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .sites-cards > :nth-child(-n+2){grid-column:span 2}
   }
   .rest{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-block-start:var(--space-8)}
   .rest a{display:inline-flex;align-items:center;min-block-size:2.5rem;padding-inline:var(--space-4);
@@ -327,7 +325,7 @@
     <p class="kicker rise">Measured, not claimed</p>
     <div class="row" style="margin-block-start:var(--space-8)">
       <div class="rise"><b data-count="51">51</b><span>objective gates, all green</span></div>
-      <div class="rise"><b data-count="56">56</b><span>pages rendered here</span></div>
+      <div class="rise"><b data-count="57">57</b><span>pages rendered here</span></div>
       <div class="rise"><b data-count="26">26</b><span>runnable skills</span></div>
       <div class="rise"><b data-count="2144">2144</b><span>design systems</span></div>
       <div class="rise"><b data-count="0">0</b><span>chart libraries</span></div>
@@ -337,12 +335,13 @@
 
 <section class="work" id="sites" aria-labelledby="sitesTitle">
   <div class="wrap">
-    <p class="kicker rise">Five websites</p>
+    <p class="kicker rise">Six websites</p>
     <h2 class="rise" id="sitesTitle">Not only dashboards.</h2>
     <p class="rise">A product launch, a furniture shop, a long read in Thai, a neighbourhood
-      restaurant and a public service page. Each takes its visual language from one design
-      system in the library, and each passed the same gates as every screen below. The brands,
-      people and figures are fictional, and every page says so.</p>
+      restaurant, a public service page and a beauty shop. Each passed the same gates as every
+      screen below. The first five take their visual language from one design system in the
+      library, and their brands, people and figures are fictional, as every page says. The
+      sixth is a redesign proposal for a real shop, Agogo Store.</p>
     <div class="cards sites-cards">
       <a class="card rise tilt" href="./sites/launch/index.html">
         <img src="./thumbs/site-launch.png" width="1200" height="760" loading="lazy" decoding="async" alt="Product launch page for a fictional desk speaker, a large light headline beside a drawing of the speaker" />
@@ -359,6 +358,9 @@
       <a class="card rise tilt" href="./sites/gov/index.html">
         <img src="./thumbs/site-gov.png" width="1200" height="760" loading="lazy" decoding="async" alt="Thai public service page for renewing a shop licence, a navy hero under a banner saying it is a fictional example" />
         <span class="body"><strong>Public service, in Thai</strong><span>An eligibility checker in plain Thai, in the korea-gov language</span></span></a>
+      <a class="card rise tilt" href="./sites/agogo/index.html">
+        <img src="./thumbs/site-agogo.png" width="1200" height="760" loading="lazy" decoding="async" alt="Beauty and wellness shop home page on a cream canvas: a large navy serif headline beside a pink tile holding a featured product" />
+        <span class="body"><strong>Beauty and wellness shop</strong><span>A home page redesign for Agogo Store, in its own colours</span></span></a>
     </div>
   </div>
 </section>
