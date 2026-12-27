@@ -58,7 +58,7 @@ Not a mockup. These are screenshots of the files in `examples/`, taken by
 what you see below is what the gate run passed, in both themes.
 
 **Click through them yourself: [plugin87.github.io/ux-ui-agent-skills](https://plugin87.github.io/ux-ui-agent-skills/).**
-There are 56 live pages (twenty whole-product screens, five websites from a
+There are 57 live pages (twenty whole-product screens, six websites from a
 product launch to a Thai public service page, every component harness, both
 reference screens and an iPhone Duo simulator), with a theme toggle. No install,
 no clone.

@@ -23,6 +23,11 @@ five twice, and each was revised against both rounds of findings. The long read
 names no real city, river, flood or app, and each footer says in plain words what
 was tested.
 
+**A sixth website: the Agogo Store home page.** `examples/sites/agogo/` is a redesign
+proposal for a real shop, in the shop's own colours, with the audit it answers in
+`AUDIT.md`. It is registered in `accuracy_report.mjs` beside the other five and has
+its card on the front door.
+
 **The contrast gates read oklch.** Chrome reports a computed colour in the syntax
 it was written in, and `measure_render.mjs` and `verify_states.mjs` pulled the
 numbers out of the string, so `oklch(0.2 0.014 30)` read as `rgb(0.2, 0.014, 30)`.

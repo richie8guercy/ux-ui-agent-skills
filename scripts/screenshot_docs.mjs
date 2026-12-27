@@ -83,12 +83,13 @@ const THUMBS = [
   ['examples/templates/trial.html',    'tpl-trial.png',       'light', [1200, 760]],
   ['examples/templates/training.html', 'tpl-training.png',    'dark',  [1200, 760]],
   ['examples/templates/weather.html',  'tpl-weather.png',     'dark',  [1200, 760]],
-  // The five websites, so the front door shows more than dashboards.
+  // The six websites, so the front door shows more than dashboards.
   ['examples/sites/launch/index.html',  'site-launch.png',     'light', [1200, 760]],
   ['examples/sites/store/index.html',   'site-store.png',      'light', [1200, 760]],
   ['examples/sites/journal/index.html', 'site-journal.png',    'light', [1200, 760]],
   ['examples/sites/local/index.html',   'site-local.png',      'light', [1200, 760]],
   ['examples/sites/gov/index.html',     'site-gov.png',        'light', [1200, 760]],
+  ['examples/sites/agogo/index.html',   'site-agogo.png',      'light', [1200, 760]],
   // The before/after pair on the front door. Same viewport, same theme, no
   // fullPage. A comparison slider is a lie if the two halves are not the same
   // frame, and these two were 1280x1140 against 1280x1500. Matching them is only
